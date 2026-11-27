@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "home-visits-connected",
+  "title": "Home visits: connected consumer",
+  "status": "example",
+  "view": "component",
+  "focus": "component",
+  "definitions": [
+    {
+      "id": "com.clodhub.home-visits",
+      "name": "Home visits",
+      "kind": "component",
+      "status": "example",
+      "package": "pkg:clod/com.clodhub/home-visits",
+      "version": "0.1.0",
+      "ports": [
+        {
+          "id": "home-visits",
+          "name": "Home visits",
+          "direction": "output",
+          "kind": "interface",
+          "type": "com.clodhub/home-visits",
+          "version": "1.0.0"
+        }
+      ],
+      "settings": [
+        {
+          "id": "radiusKm",
+          "name": "Radiuskm",
+          "type": "number",
+          "required": false,
+          "secret": false,
+          "default": 25
+        },
+        {
+          "id": "calloutFee",
+          "name": "Calloutfee",
+          "type": "number",
+          "required": false,
+          "secret": false,
+          "default": 5000
+        },
+        {
+          "id": "travelMinutes",
+          "name": "Travelminutes",
+          "type": "number",
+          "required": false,
+          "secret": false,
+          "default": 30
+        },
+        {
+          "id": "minimumMinutes",
+          "name": "Minimumminutes",
+          "type": "number",
+          "required": false,
+          "secret": false,
+          "default": 60
+        },
+        {
+          "id": "gapMinutes",
+          "name": "Gapminutes",
+          "type": "number",
+          "required": false,
+          "secret": false,
+          "default": 5
+        }
+      ]
+    },
+    {
+      "id": "consumer",
+      "name": "Example application consumer",
+      "kind": "application",
+      "status": "example",
+      "revision": "0.1.0",
+      "ports": [
+        {
+          "id": "home-visits",
+          "name": "Home visits",
+          "direction": "input",
+          "kind": "interface",
+          "type": "com.clodhub/home-visits",
+          "version": "1.0.0",
+          "required": true,
+          "cardinality": "one"
+        }
+      ],
+      "settings": []
+    }
+  ],
+  "instances": [
+    {
+      "id": "component",
+      "name": "Home visits",
+      "definition": "com.clodhub.home-visits",
+      "configuration": {}
+    },
+    {
+      "id": "consumer",
+      "name": "Example consumer",
+      "definition": "consumer",
+      "configuration": {}
+    }
+  ],
+  "connections": [
+    {
+      "source": {
+        "instance": "component",
+        "port": "home-visits"
+      },
+      "target": {
+        "instance": "consumer",
+        "port": "home-visits"
+      }
+    }
+  ]
+}
