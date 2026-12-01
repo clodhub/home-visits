@@ -1,6 +1,6 @@
 // Results of the source's haversineDistanceKm (see SOURCE.md) from an invented
-// studio in central Madrid, run by a copy of that code outside the package. Generated; do not edit.
-export const studio = {"lat":40.4168,"lng":-3.7038};
+// shop in central Madrid, run by a copy of that code outside the package. Generated; do not edit.
+export const shop = {"lat":40.4168,"lng":-3.7038};
 
 export const distances = [
   {

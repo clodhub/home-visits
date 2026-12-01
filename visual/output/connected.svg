@@ -23,7 +23,7 @@
 <text xml:space="preserve" text-anchor="start" x="45.12" y="-256.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">Component | Example definition</text>
 <text xml:space="preserve" text-anchor="start" x="88.25" y="-246.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">Home visits</text>
 <text xml:space="preserve" text-anchor="start" x="40.25" y="-236.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">pkg:clod/com.clodhub/home&#45;visits</text>
-<text xml:space="preserve" text-anchor="start" x="65.75" y="-226.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">Example version 0.1.0</text>
+<text xml:space="preserve" text-anchor="start" x="65.75" y="-226.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">Example version 0.2.0</text>
 <text xml:space="preserve" text-anchor="start" x="9" y="-198" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#edf2fa">INPUTS</text>
 <text xml:space="preserve" text-anchor="start" x="161.5" y="-198" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#edf2fa">OUTPUTS</text>
 <polygon fill="#222b3a" stroke="none" points="3,-128 3,-188 60,-188 60,-128 3,-128"/>
@@ -31,7 +31,7 @@
 <text xml:space="preserve" text-anchor="start" x="104.88" y="-168.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#edf2fa">Home visits </text>
 <text xml:space="preserve" text-anchor="start" x="174.62" y="-168.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#65d6ff">●</text>
 <text xml:space="preserve" text-anchor="start" x="70" y="-158.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">interface:</text>
-<text xml:space="preserve" text-anchor="start" x="70" y="-148.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">com.clodhub/home&#45;visits @ 1.0.0</text>
+<text xml:space="preserve" text-anchor="start" x="70" y="-148.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">com.clodhub/home&#45;visits @ 1.1.0</text>
 <text xml:space="preserve" text-anchor="start" x="110.12" y="-138.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">provided output</text>
 <text xml:space="preserve" text-anchor="start" x="9" y="-112" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#edf2fa">Radiuskm: 25</text>
 <text xml:space="preserve" text-anchor="start" x="9" y="-87" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#edf2fa">Calloutfee: 5000</text>
@@ -55,7 +55,7 @@
 <text xml:space="preserve" text-anchor="start" x="370.38" y="-168.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#65d6ff">●</text>
 <text xml:space="preserve" text-anchor="start" x="377.88" y="-168.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="12.00" fill="#edf2fa"> Home visits</text>
 <text xml:space="preserve" text-anchor="start" x="335.5" y="-158" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">interface:</text>
-<text xml:space="preserve" text-anchor="start" x="335.5" y="-148" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">com.clodhub/home&#45;visits @ 1.0.0</text>
+<text xml:space="preserve" text-anchor="start" x="335.5" y="-148" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">com.clodhub/home&#45;visits @ 1.1.0</text>
 <text xml:space="preserve" text-anchor="start" x="379.38" y="-138" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#edf2fa">required / one</text>
 <polygon fill="#222b3a" stroke="none" points="492.5,-127.5 492.5,-187.5 563,-187.5 563,-127.5 492.5,-127.5"/>
 <polygon fill="none" stroke="#6b7d95" points="324.5,-125.5 324.5,-278.25 565,-278.25 565,-125.5 324.5,-125.5"/>

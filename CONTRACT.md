@@ -26,7 +26,7 @@ Dependencies: none.
 `tools.lock.json` pins verification tools: node 26.5. Licence: `Apache-2.0` (`LICENCE`, `NOTICE`).
 
 ## Provided interfaces
-- `interfaces/home-visits.json` defines `home-visits` (com.clodhub/home-visits) version 1.0.0.
+- `interfaces/home-visits.json` defines `home-visits` (com.clodhub/home-visits) version 1.1.0.
 
 ## Required interfaces
 None.
@@ -46,7 +46,7 @@ No account. Geocoding needs a service with Nominatim's search API, chosen by the
 - `node --test tests/web.test.ts` (web, required-local; tools: node 26.5)
 
 ## Scenarios and presentation
-Example Studio in Madrid offers its massages at home within 25 km for 5000 and 30 minutes of travel each way. A customer books a 60-minute Relaxing Massage at home: the page finds the address through the studio's own geocoding service, shows the distance and the fee, and the server refuses the request if the pin was moved outside the area (`OUTSIDE_AREA`). A Deep Facial is not offered at home, so the page does not offer a visit.
+Example Shop in Madrid offers its services at home within 25 km for 5000 and 30 minutes of travel each way. A customer books Example service 1 for 60 minutes at home: the page finds the address through the shop's own geocoding service, shows the distance and the fee, and the server refuses the request if the pin was moved outside the area (`OUTSIDE_AREA`). A Example service 2 is not offered at home, so the page does not offer a visit.
 
 ## Updates and removal
 Patch updates replace the files only; the component keeps no data.

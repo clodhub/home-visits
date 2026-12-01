@@ -3,14 +3,14 @@
 ## For the agent
 Select this component for the home-visits slot when the shop offers visits at its customers' homes. Set `radiusKm` and `calloutFee` from the recipe's answers and leave the other settings at their defaults unless the owner gives other times. Do not choose a geocoding service for the owner: tell the developer that `geocode` needs one, point them to the Nominatim usage policy (https://operations.osmfoundation.org/policies/nominatim/) and its limits (one request a second for the whole site, a User-Agent naming the site, attribution, no use built into agent-built applications without their own decision), and record the endpoint they choose in the application's configuration.
 
-- Select package `pkg:clod/com.clodhub/home-visits` version `0.1.0`.
+- Select package `pkg:clod/com.clodhub/home-visits` version `0.2.0`.
 - Settings to configure:
   - `radiusKm` (integer; optional; default `25`)
   - `calloutFee` (integer; optional; default `5000`)
   - `travelMinutes` (integer; optional; default `30`)
   - `minimumMinutes` (integer; optional; default `60`)
   - `gapMinutes` (integer; optional; default `5`)
-- Connect the provided `home-visits` (com.clodhub/home-visits 1.0.0) to the reservations component (its optional `home-visits` port); the booking page uses the same module.
+- Connect the provided `home-visits` (com.clodhub/home-visits 1.1.0) to the reservations component (its optional `home-visits` port); the booking page uses the same module.
 - The component needs no account; a geocoding service the developer chooses may need its own, with its key kept in the application's environment.
 
 ## For the developer

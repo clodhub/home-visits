@@ -75,7 +75,7 @@ const CACHE_SIZE = 100;
 export type GeocodeOptions = {
   /** The search address of a service that answers Nominatim's search API, chosen by the application's developer. */
   endpoint: string;
-  /** Names the application, such as "Example Studio bookings (https://example.com)". */
+  /** Names the application, such as "Example Shop bookings (https://example.com)". */
   userAgent: string;
   fetch?: (url: string, init: { headers: Record<string, string>; signal?: AbortSignal }) => Promise<{ ok: boolean; json(): Promise<unknown> }>;
   signal?: AbortSignal;
@@ -122,7 +122,7 @@ function remember(entry: Service, key: string, point: Point | null): void {
 export async function geocode(address: { street: string; city: string; postalCode: string }, options: GeocodeOptions): Promise<Point | null> {
   const userAgent = options?.userAgent;
   if (typeof userAgent !== "string" || !/^[\x20-\x7E]{1,256}$/.test(userAgent) || userAgent.trim() === "") {
-    throw new RangeError("userAgent names the application, such as \"Example Studio bookings (https://example.com)\"");
+    throw new RangeError("userAgent names the application, such as \"Example Shop bookings (https://example.com)\"");
   }
   let url: URL;
   try {
