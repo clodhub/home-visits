@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "jobs": [
+    "home-visits"
+  ],
+  "profiles": [
+    {
+      "id": "any",
+      "load": {},
+      "cost": "none",
+      "regions": [
+        "any"
+      ],
+      "compliance": []
+    }
+  ],
+  "notes": "Functions in the application. Geocoding uses the service the developer configures; there is no default. The public OpenStreetMap Nominatim service allows at most one request a second per application and limits automated use (https://operations.osmfoundation.org/policies/nominatim/, read for this component)."
+}
